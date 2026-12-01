@@ -1,5 +1,5 @@
-const CACHE='readmate-v4104-date-inline';
-const ASSETS=['./','./index.html','./icon.svg','./manifest.webmanifest','./firebase-config.js','./cloud.js?v=4104','./mdx-local.js?v=493','./mdx-worker.js?v=493'];
+const CACHE='readmate-v4110-paragraph-matching';
+const ASSETS=['./','./index.html','./icon.svg','./manifest.webmanifest','./firebase-config.js','./cloud.js?v=4110','./mdx-local.js?v=493','./mdx-worker.js?v=493'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS))));
 self.addEventListener('message',event=>{if(event.data?.type==='READMATE_ACTIVATE_UPDATE')self.skipWaiting()});
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('readmate-v')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

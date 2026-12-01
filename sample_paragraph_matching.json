@@ -1,0 +1,29 @@
+{
+  "type": "paragraph_matching",
+  "title": "The Changing Role of Libraries",
+  "level": "CET-6 段落匹配",
+  "studyDate": "2026-12-01",
+  "passage": "[A] Libraries are changing to meet community needs.\n\n[B] Workshops help older people use digital services.\n\n[C] Libraries offer quiet places to study.\n\n[D] Some libraries lend musical instruments.",
+  "questions": [
+    {
+      "q": "Older adults can learn to use online services.",
+      "answer": "B",
+      "explanation": "定位 B：Workshops help older people use digital services. online services 对应 digital services。"
+    },
+    {
+      "q": "People can borrow musical equipment.",
+      "answer": "D",
+      "explanation": "定位 D：Some libraries lend musical instruments. borrow 对应 lend。"
+    },
+    {
+      "q": "Libraries provide peaceful study spaces.",
+      "answer": "C",
+      "explanation": "定位 C：quiet places to study。"
+    },
+    {
+      "q": "Digital skills are taught to senior citizens.",
+      "answer": "B",
+      "explanation": "定位 B：older people 对应 senior citizens。"
+    }
+  ]
+}
